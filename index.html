@@ -20,11 +20,9 @@
 <body>
 
     <!-- Texto en movimiento -->
-    <div class="marquee">
-        <div class="marquee-content">
-            <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
-            <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
-        </div>
+    <div class="marquee-content">
+        <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
+        <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
     </div>
 
     <!-- Menú lateral desplegable (único) -->
@@ -519,22 +517,23 @@
         const menuLinks = document.querySelector(".menu-links");
 
         if (menuToggle && menuLinks) {
-            function cerrarMenu() {
+            const cerrarMenu = () => {
                 menuToggle.setAttribute("aria-expanded", "false");
                 menuLinks.classList.add("is-collapsed");
-            }
+                menuLinks.style.display = "none";
+            };
 
-            function abrirMenu() {
+            const abrirMenu = () => {
                 menuToggle.setAttribute("aria-expanded", "true");
                 menuLinks.classList.remove("is-collapsed");
-            }
+                menuLinks.style.display = "";
+            };
 
             menuToggle.addEventListener("click", () => {
                 const abierto = menuToggle.getAttribute("aria-expanded") === "true";
                 abierto ? cerrarMenu() : abrirMenu();
             });
 
-            // Cerrar con la tecla Escape
             document.addEventListener("keydown", (e) => {
                 if (e.key === "Escape") cerrarMenu();
             });

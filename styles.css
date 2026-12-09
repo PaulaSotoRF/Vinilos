@@ -1627,3 +1627,24 @@ footer {
 
 .menu-acordeon summary::after { content: " +"; }
 .menu-acordeon details[open] summary::after { content: " −"; }
+
+.marquee {
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.marquee-content {
+    display: flex;
+    width: max-content;
+    animation: marquee-scroll 25s linear infinite;
+}
+
+.marquee-content span {
+    flex-shrink: 0;
+    padding-right: 1rem;
+}
+
+@keyframes marquee-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
