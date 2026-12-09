@@ -46,6 +46,23 @@
         <a href="#historias">Historias</a>
         <a href="#contacto">Contacto</a>
     </nav>
+
+    <!-- Acordeón de texto -->
+    <div class="menu-acordeon">
+        <h3>Sobre Vinyl Records</h3>
+        <p>Descubre nuestra colección de discos de vinilo.</p>
+
+        <details>
+            <summary>Leer más</summary>
+            <p>
+                En Vinyl Records somos apasionados de la música y de la
+                cultura del vinilo. Ofrecemos discos de diferentes géneros,
+                desde clásicos del rock hasta jazz, soul y música moderna.
+                Nuestro objetivo es mantener viva la experiencia de escuchar
+                música en vinilo.
+            </p>
+        </details>
+    </div>
 </aside>
     <div class="page">
 
@@ -545,21 +562,6 @@ menuToggle.addEventListener("click", () => {
             });
         });
 
-    </script>
-
-        
-
-    <!-- Funcionamiento del menú lateral -->
-    <script>
-        const menuToggle = document.getElementById("menuToggle");
-        const menuNav = document.getElementById("menuNav");
-
-        menuToggle.addEventListener("click", function () {
-            menuNav.classList.toggle("active");
-
-            const abierto = menuNav.classList.contains("active");
-            menuToggle.setAttribute("aria-expanded", abierto);
-        });
     </script>
 
 </body>
