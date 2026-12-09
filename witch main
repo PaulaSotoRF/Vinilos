@@ -1,0 +1,35 @@
+[33mcommit 15c822c4b18303d00529c6b7e4e2e326b4979b42[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Monica <moblancomerino153@gmail.com>
+Date:   Tue Oct 6 09:50:19 2026 +0200
+
+    crear la página
+
+[33mcommit 67edcbc3d6a61a7857422a4fb3a313e2f038bded[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmaster[m[33m)[m
+Author: Monica <moblancomerino153@gmail.com>
+Date:   Tue Sep 29 11:55:17 2026 +0200
+
+    Añade el pie de página
+
+[33mcommit 456b08b4b526a442364283d9f2f118e9f6086ba5[m
+Author: Monica <moblancomerino153@gmail.com>
+Date:   Tue Sep 29 11:54:52 2026 +0200
+
+    Mejora los estilos del contenido
+
+[33mcommit 40f1412aceb6a7c9c9fe49ea34d2b9f417a51425[m
+Author: Monica <moblancomerino153@gmail.com>
+Date:   Tue Sep 29 11:54:32 2026 +0200
+
+    Corrige un error de staging y actualiza los estilos
+
+[33mcommit 734be0658c984731e3c96c487f98fb57150202e2[m
+Author: Monica <moblancomerino153@gmail.com>
+Date:   Tue Sep 29 11:53:38 2026 +0200
+
+    Añade contenido a la página principal
+
+[33mcommit 0243263c64b4a6833240734877633c2402b75363[m
+Author: Monica <moblancomerino153@gmail.com>
+Date:   Tue Sep 29 11:52:56 2026 +0200
+
+    Crea la estructura inicial del proyecto
