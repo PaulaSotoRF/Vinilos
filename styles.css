@@ -1776,7 +1776,6 @@ footer {
             text-align: left;
         }
     }
->>>>>>> rama-footer
 
 
 
@@ -1860,10 +1859,31 @@ footer {
 }
 
 @keyframes mover-marquee {
+
+ .marquee {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    background-color: #1a1412;
+    padding: 15px 0;
+}
+
+.marquee p {
+    display: inline-block;
+    padding-left: 100%;
+    animation: mover-letrero 15s linear infinite;
+    color: rgb(214, 166, 79);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+@keyframes mover-letrero {
+>>>>>>> 57ef40e (Añadir marquee a la sección principal)
     from {
         transform: translateX(0);
     }
     to {
+
         transform: translateX(-50%);
     }
 }
@@ -1920,3 +1940,8 @@ footer {
 .bm-player button:hover {
     background: #c2185b;
 }
+
+        transform: translateX(-100%);
+    }
+}
+
