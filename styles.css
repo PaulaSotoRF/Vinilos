@@ -1659,7 +1659,7 @@ footer {
 }
 
 .menu-links.is-collapsed {
-    display: none;
+    display: none !important;
 }
 
 .menu-links a:hover {
