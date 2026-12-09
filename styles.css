@@ -53,6 +53,8 @@ body::before {
 .menu {
     position: fixed;
     inset: 0 auto 0 0;
+    background-color: #2b1d16; /* nuevo color de fondo */
+
 
     width: 220px;
 
@@ -68,7 +70,6 @@ body::before {
     display: flex;
     flex-direction: column;
 }
-
 
 .menu h2 {
     font-family: "Space Grotesk", sans-serif;
@@ -125,6 +126,35 @@ body::before {
 
 .menu nav a:hover::before {
     height: 20px;
+}
+
+.menu-acordeon {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(214, 166, 79, 0.3);
+    color: #f3e9dc;
+}
+
+.menu-acordeon h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: rgb(214, 166, 79);
+}
+
+.menu-acordeon summary {
+    cursor: pointer;
+    color: rgb(214, 166, 79);
+    font-weight: 600;
+    list-style: none;
+}
+
+.menu-acordeon summary::after { content: " +"; }
+.menu-acordeon details[open] summary::after { content: " −"; }
+
+.menu-acordeon details p {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
 }
 
 /* =====================================================
@@ -1777,97 +1807,6 @@ footer {
         }
     }
 >>>>>>> rama-footer
-
-
-
-/* MENU LATERAL DESPLEGABLE */
-
-.menu-heading {
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
-}
-
-.menu h2 {
-    margin-bottom: 0;
-}
-
-.menu h2 a {
-    color: rgb(214, 166, 79);
-    text-decoration: none;
-}
-
-.menu-toggle {
-    align-self: flex-start;
-    padding: 10px 14px;
-    border: 1px solid rgba(214, 166, 79, .5);
-    border-radius: 4px;
-    color: rgb(214, 166, 79);
-    background: transparent;
-    font-family: inherit;
-    font-size: 12px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    cursor: pointer;
-}
-
-.menu-toggle:hover {
-    background: rgb(214, 166, 79);
-    color: #111;
-}
-
-.menu-links {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    max-height: 500px;
-    overflow: hidden;
-    opacity: 1;
-    margin-top: 20px;
-    transition: max-height .3s ease, opacity .3s ease, margin .3s ease;
-}
-
-.menu-links.is-collapsed {
-    max-height: 0;
-    opacity: 0;
-    margin-top: 0;
-    pointer-events: none;
-}
-
-/* TEXTO EN MOVIMIENTO */
-.marquee {
-    width: 100%;
-    overflow: hidden;
-    white-space: nowrap;
-    padding: 18px 0;
-    background: rgb(214, 166, 79);
-    color: #111;
-}
-
-.marquee-content {
-    display: flex;
-    width: max-content;
-    animation: mover-marquee 20s linear infinite;
-}
-
-.marquee-content span {
-    display: block;
-    flex-shrink: 0;
-    font-size: 18px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    padding-right: 40px;
-}
-
-@keyframes mover-marquee {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(-50%);
-    }
-}
-
 .bm-player {
     display: flex;
     flex-direction: column;
