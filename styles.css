@@ -53,6 +53,8 @@ body::before {
 .menu {
     position: fixed;
     inset: 0 auto 0 0;
+    background-color: #2b1d16; /* nuevo color de fondo */
+
 
     width: 220px;
 
@@ -68,7 +70,6 @@ body::before {
     display: flex;
     flex-direction: column;
 }
-
 
 .menu h2 {
     font-family: "Space Grotesk", sans-serif;
@@ -125,6 +126,35 @@ body::before {
 
 .menu nav a:hover::before {
     height: 20px;
+}
+
+.menu-acordeon {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(214, 166, 79, 0.3);
+    color: #f3e9dc;
+}
+
+.menu-acordeon h3 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: rgb(214, 166, 79);
+}
+
+.menu-acordeon summary {
+    cursor: pointer;
+    color: rgb(214, 166, 79);
+    font-weight: 600;
+    list-style: none;
+}
+
+.menu-acordeon summary::after { content: " +"; }
+.menu-acordeon details[open] summary::after { content: " −"; }
+
+.menu-acordeon details p {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
 }
 
 /* =====================================================
@@ -1778,7 +1808,6 @@ footer {
     }
 
 
-
 /* MENU LATERAL DESPLEGABLE */
 
 .menu-heading {
@@ -1878,7 +1907,6 @@ footer {
 }
 
 @keyframes mover-letrero {
->>>>>>> 57ef40e (Añadir marquee a la sección principal)
     from {
         transform: translateX(0);
     }
