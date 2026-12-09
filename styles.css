@@ -1629,8 +1629,16 @@ footer {
 .menu-acordeon details[open] summary::after { content: " −"; }
 
 .marquee {
+    margin-left: 220px;
     overflow: hidden;
     white-space: nowrap;
+    padding: 18px 0;
+    background: rgb(214, 166, 79);
+    color: #1a1412;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+    letter-spacing: .25em;
+    text-transform: uppercase;
 }
 
 .marquee-content {
@@ -1647,4 +1655,12 @@ footer {
 @keyframes marquee-scroll {
     from { transform: translateX(0); }
     to   { transform: translateX(-50%); }
+}
+
+@media (max-width: 1100px) {
+    .marquee { margin-left: 180px; }
+}
+
+@media (max-width: 700px) {
+    .marquee { margin-left: 0; }
 }
