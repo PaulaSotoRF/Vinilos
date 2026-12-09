@@ -1887,3 +1887,57 @@ footer {
 @media (max-width: 700px) {
     .marquee { margin-left: 0; }
 }
+
+
+/* MENU LATERAL DESPLEGABLE */
+.menu-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.menu h2 {
+    margin-bottom: 0;
+}
+
+.menu h2 a {
+    color: rgb(214, 166, 79);
+    text-decoration: none;
+}
+
+.menu-toggle {
+    align-self: flex-start;
+    padding: 10px 14px;
+    border: 1px solid rgba(214, 166, 79, .5);
+    border-radius: 4px;
+    color: rgb(214, 166, 79);
+    background: transparent;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.menu-toggle:hover {
+    background: rgb(214, 166, 79);
+    color: #111;
+}
+
+.menu-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 500px;
+    overflow: hidden;
+    opacity: 1;
+    margin-top: 20px;
+    transition: max-height .3s ease, opacity .3s ease, margin .3s ease;
+}
+
+.menu-links.is-collapsed {
+    max-height: 0;
+    opacity: 0;
+    margin-top: 0;
+    pointer-events: none;
+}
