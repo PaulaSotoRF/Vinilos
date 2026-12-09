@@ -507,61 +507,33 @@
     </div>
 
     <script>
-const bmGif = document.getElementById("bmGif");
-const bmVideo = document.getElementById("bmVideo");
-const bmBtn = document.getElementById("bmBtn");
-
-bmBtn.addEventListener("click", async () => {
-
-    if (bmVideo.paused) {
-        bmGif.style.display = "none";
-        bmVideo.style.display = "block";
-
-        bmVideo.muted = false;
-        bmVideo.defaultMuted = false;
-        bmVideo.volume = 1;
-
-
-        try {
-            await bmVideo.play();
-            bmBtn.textContent = "⏸ Pausar a Bruno Mars";
-        } catch (error) {
-            console.error("Error:", error);
-            bmBtn.textContent = "No se pudo reproducir";
-        }
-
-    } else {
-        bmVideo.pause();
-        bmBtn.textContent = "▶ Escuchar a Bruno Mars";
-    }
-});
-
-
-        const menuToggle = document.querySelector(".menu-toggle");
+const menuToggle = document.querySelector(".menu-toggle");
 const menuLinks = document.querySelector(".menu-links");
+
+function cerrarMenu() {
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuLinks.classList.add("is-collapsed");
+}
+
+function abrirMenu() {
+    menuToggle.setAttribute("aria-expanded", "true");
+    menuLinks.classList.remove("is-collapsed");
+}
 
 menuToggle.addEventListener("click", () => {
     const abierto = menuToggle.getAttribute("aria-expanded") === "true";
-    menuToggle.setAttribute("aria-expanded", String(!abierto));
-    menuLinks.classList.toggle("is-collapsed", abierto);
+    abierto ? cerrarMenu() : abrirMenu();
 });
-        const spotlight = document.querySelector(".spotlight");
-        const slides = [...spotlight.querySelectorAll(".spotlight-slide")];
-        const counter = spotlight.querySelector(".spotlight-counter");
-        let activeSlide = 0;
 
-        spotlight.querySelectorAll(".spotlight-arrow").forEach((button) => {
-            button.addEventListener("click", () => {
-                slides[activeSlide].hidden = true;
-                activeSlide = (activeSlide + Number(button.dataset.direction) + slides.length) % slides.length;
-                slides[activeSlide].hidden = false;
-                slides[activeSlide].classList.remove("is-active");
-                void slides[activeSlide].offsetWidth;
-                slides[activeSlide].classList.add("is-active");
-                counter.textContent = `${String(activeSlide + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
-            });
-        });
+// Opcional: cerrar al hacer clic en un enlace
+menuLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", cerrarMenu);
+});
 
+// Opcional: cerrar con la tecla Escape
+document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") cerrarMenu();
+});
     </script>
 
 </body>
