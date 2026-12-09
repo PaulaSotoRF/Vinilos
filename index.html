@@ -18,18 +18,19 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
- <!-- Texto en movimiento -->
-<div class="marquee">
-    <div class="marquee-content">
-        <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
-        <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
-    </div>
-</div>
-    <!-- Menú lateral -->
 
+    <!-- Texto en movimiento -->
+    <div class="marquee">
+        <div class="marquee-content">
+            <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
+            <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
+        </div>
+    </div>
+
+    <!-- Menú lateral desplegable (único) -->
     <aside class="menu">
         <div class="menu-heading">
-            <h2 style="color: rgb(214, 166, 79);">Vinyl<span>.</span></h2>
+            <h2><a href="#inicio" style="color: rgb(214, 166, 79);">Vinyl<span>.</span></a></h2>
 
             <button
                 class="menu-toggle"
@@ -51,47 +52,6 @@
         </nav>
     </aside>
 
-
-<!-- Menú lateral desplegable -->
-<aside class="menu">
-    <div class="menu-heading">
-        <h2><a href="#inicio">Vinyl<span>.</span></a></h2>
-
-
-        <button class="menu-toggle" type="button" aria-expanded="true" aria-controls="menu-links">
-            ☰ Secciones
-        </button>
-    </div>
-
-
-
-    <nav id="menu-links" class="menu-links">
-        <a href="#inicio">Inicio</a>
-        <a href="#oferta">Oferta</a>
-        <a href="#nosotros">Sobre nosotros</a>
-        <a href="#catalogo">Catálogo</a>
-        <a href="#relevantes">Relevantes</a>
-        <a href="#historias">Historias</a>
-        <a href="#contacto">Contacto</a>
-    </nav>
-
-    <!-- Acordeón de texto -->
-    <div class="menu-acordeon">
-        <h3>Sobre Vinyl Records</h3>
-        <p>Descubre nuestra colección de discos de vinilo.</p>
-
-        <details>
-            <summary>Leer más</summary>
-            <p>
-                En Vinyl Records somos apasionados de la música y de la
-                cultura del vinilo. Ofrecemos discos de diferentes géneros,
-                desde clásicos del rock hasta jazz, soul y música moderna.
-                Nuestro objetivo es mantener viva la experiencia de escuchar
-                música en vinilo.
-            </p>
-        </details>
-    </div>
-</aside>
     <div class="page">
 
         <header>
@@ -111,10 +71,10 @@
 
                     <h1>
                         Tus especialistas en vinilo
-                     </h1>
+                    </h1>
 
                     <p class="welcome">
-                        Sumergite en una selección exclusiva de vinilos
+                        Sumérgete en una selección exclusiva de vinilos
                         de colección y disfruta de la música en su estado
                         más puro y auténtico.
                     </p>
@@ -133,12 +93,7 @@
 
             </section>
 
-            <!-- Marquee: texto en movimiento -->
-            <div class="marquee">
-                <p>VINYL RECORDS · LA MÚSICA NUNCA SE DETIENE · VINYL RECORDS ·</p>
-            </div>
-
-            
+            <!-- Oferta -->
             <section class="offer-section" id="oferta" aria-labelledby="offer-title">
                 <div class="offer-image">
                     <span class="offer-tag">EDICIÓN ESPECIAL</span>
@@ -187,7 +142,6 @@
                 </div>
             </section>
 
-
             <!-- Sobre nosotros -->
             <section class="about" id="nosotros">
 
@@ -195,9 +149,26 @@
 
                 <p>
                     Fundada en 1986, <strong>Vinyl Records</strong> lleva
-                     durante casi cuatro décadas vendiendo vinilos de todas las
-                     categorías. Desde los más clásicos a los más actuales. Tus vinilos, en un solo lugar.
+                    durante casi cuatro décadas vendiendo vinilos de todas las
+                    categorías. Desde los más clásicos a los más actuales. Tus vinilos, en un solo lugar.
                 </p>
+
+                <!-- Acordeón de texto (movido aquí, con id propio) -->
+                <div class="menu-acordeon" id="nosotros-acordeon">
+                    <h3>Sobre Vinyl Records</h3>
+                    <p>Descubre nuestra colección de discos de vinilo.</p>
+
+                    <details>
+                        <summary>Leer más</summary>
+                        <p>
+                            En Vinyl Records somos apasionados de la música y de la
+                            cultura del vinilo. Ofrecemos discos de diferentes géneros,
+                            desde clásicos del rock hasta jazz, soul y música moderna.
+                            Nuestro objetivo es mantener viva la experiencia de escuchar
+                            música en vinilo.
+                        </p>
+                    </details>
+                </div>
 
             </section>
 
@@ -287,6 +258,7 @@
                 </div>
             </section>
 
+            <!-- Artistas destacados -->
             <section class="spotlight" id="relevantes" aria-label="Selección visual de discos destacados">
                 <div class="spotlight-head">
                     <span class="eyebrow">Selección especial</span>
@@ -368,7 +340,7 @@
 
                     <div class="historia-imagen">
                         <img
-                            src="img/BrunoMars.webp" width="80px"
+                            src="img/BrunoMars.webp"
                             alt="Bruno Mars"
                         >
                     </div>
@@ -409,33 +381,34 @@
                         </p>
                     </div>
 
-                   <div class="bm-player">
+                    <div class="bm-player">
 
-   <div style="display:flex; gap:10px; width:100%; align-items:flex-start;">
+                        <div style="display:flex; gap:10px; width:100%; align-items:flex-start;">
 
-    <img
-        src="./img/bruno-mars.gif"
-        alt="Bruno Mars GIF"
-        style="width:50%; border-radius:15px; display:block;"
-    />
+                            <img
+                                src="./img/bruno-mars.gif"
+                                alt="Bruno Mars GIF"
+                                style="width:50%; border-radius:15px; display:block;"
+                            />
 
-    <video
-        id="bmVideo"
-        src="./bruno-mars.mp4"
-        controls
-        loop
-        playsinline
-        preload="auto"
-        style="width:50%; border-radius:15px; display:block;"
-    ></video>
+                            <video
+                                id="bmVideo"
+                                src="./bruno-mars.mp4"
+                                controls
+                                loop
+                                playsinline
+                                preload="metadata"
+                                style="width:50%; border-radius:15px; display:block;"
+                            ></video>
 
-</div>
+                        </div>
 
                         <a
                             class="catalog-link"
                             href="https://www.youtube.com/watch?v=fXw0jcYbqdo&list=RDfXw0jcYbqdo&start_radio=1"
                             target="_blank"
-                            rel="noopener noreferrer" style="color: rgb(214, 166, 79); background-color: #fff;">
+                            rel="noopener noreferrer"
+                            style="color: rgb(214, 166, 79); background-color: #fff;">
                             Ver vídeo en YouTube
                         </a>
                     </div>
@@ -443,6 +416,7 @@
                 </article>
             </section>
 
+            <!-- Contacto -->
             <section class="contacto" id="contacto">
                 <div class="contacto-header">
                     <span class="eyebrow">Contacto</span>
@@ -468,9 +442,10 @@
             </section>
 
         </main>
+
         <footer class="site-footer">
             <div class="footer-container">
-                
+
                 <!-- Columna 1: Logo y descripción -->
                 <div class="footer-col footer-brand-col">
                     <h2 class="footer-logo">Vinyl<span>.</span></h2>
@@ -486,12 +461,12 @@
                 <div class="footer-col">
                     <h3>Explora</h3>
                     <ul>
-                        <li><a href="#">Inicio</a></li>
-                        <li><a href="#">Oferta especial</a></li>
-                        <li><a href="#">Sobre nosotros</a></li>
-                        <li><a href="#">Catálogo</a></li>
-                        <li><a href="#">Artistas destacados</a></li>
-                        <li><a href="#">Historias</a></li>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#oferta">Oferta especial</a></li>
+                        <li><a href="#nosotros">Sobre nosotros</a></li>
+                        <li><a href="#catalogo">Catálogo</a></li>
+                        <li><a href="#relevantes">Artistas destacados</a></li>
+                        <li><a href="#historias">Historias</a></li>
                     </ul>
                 </div>
 
@@ -500,18 +475,18 @@
                     <h3>Síguenos</h3>
                     <p class="social-subtitle">La música también se comparte.</p>
                     <ul>
-                        <li><a href="#" target="_blank">Instagram ↗</a></li>
-                        <li><a href="#" target="_blank">TikTok ↗</a></li>
-                        <li><a href="#" target="_blank">YouTube ↗</a></li>
-                        <li><a href="#" target="_blank">Facebook ↗</a></li>
+                        <li><a href="#" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+                        <li><a href="#" target="_blank" rel="noopener noreferrer">TikTok ↗</a></li>
+                        <li><a href="#" target="_blank" rel="noopener noreferrer">YouTube ↗</a></li>
+                        <li><a href="#" target="_blank" rel="noopener noreferrer">Facebook ↗</a></li>
                     </ul>
                 </div>
 
-                <!-- Columna 4: Nota para tus oídos (Formulario) -->
+                <!-- Columna 4: Newsletter -->
                 <div class="footer-col footer-newsletter-col">
                     <h3>Una nota para tus oídos</h3>
                     <p>Suscríbete para recibir novedades, ofertas especiales y nuevos lanzamientos en vinilo.</p>
-                    
+
                     <form class="newsletter-form" onsubmit="event.preventDefault();">
                         <label for="email-input">Tu correo electrónico</label>
                         <div class="input-group">
@@ -529,72 +504,64 @@
 
             </div>
         </footer>
-       <footer>
-    <span>Patrocinado por Prime Systems</span>
-    <span>Colaboración con SoundWave</span>
-    <span>© 2026 Vinyl. Todos los derechos reservados.</span>
-</footer>
+
+        <footer>
+            <span>Patrocinado por Prime Systems</span>
+            <span>Colaboración con SoundWave</span>
+            <span>© 2026 Vinyl. Todos los derechos reservados.</span>
+        </footer>
 
     </div>
 
     <script>
-const bmGif = document.getElementById("bmGif");
-const bmVideo = document.getElementById("bmVideo");
-const bmBtn = document.getElementById("bmBtn");
+        /* ---------- Menú acordeón ---------- */
+        const menuToggle = document.querySelector(".menu-toggle");
+        const menuLinks = document.querySelector(".menu-links");
 
-bmBtn.addEventListener("click", async () => {
+        if (menuToggle && menuLinks) {
+            const cerrarMenu = () => {
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuLinks.classList.add("is-collapsed");
+                menuLinks.style.display = "none";
+            };
 
-    if (bmVideo.paused) {
-        bmGif.style.display = "none";
-        bmVideo.style.display = "block";
+            const abrirMenu = () => {
+                menuToggle.setAttribute("aria-expanded", "true");
+                menuLinks.classList.remove("is-collapsed");
+                menuLinks.style.display = "";
+            };
 
-        bmVideo.muted = false;
-        bmVideo.defaultMuted = false;
-        bmVideo.volume = 1;
+            menuToggle.addEventListener("click", () => {
+                const abierto = menuToggle.getAttribute("aria-expanded") === "true";
+                abierto ? cerrarMenu() : abrirMenu();
+            });
 
-
-        try {
-            await bmVideo.play();
-            bmBtn.textContent = "⏸ Pausar a Bruno Mars";
-        } catch (error) {
-            console.error("Error:", error);
-            bmBtn.textContent = "No se pudo reproducir";
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") cerrarMenu();
+            });
         }
 
-    } else {
-        bmVideo.pause();
-        bmBtn.textContent = "▶ Escuchar a Bruno Mars";
-    }
-});
-
-
-        const menuToggle = document.querySelector(".menu-toggle");
-const menuLinks = document.querySelector(".menu-links");
-
-menuToggle.addEventListener("click", () => {
-    const abierto = menuToggle.getAttribute("aria-expanded") === "true";
-    menuToggle.setAttribute("aria-expanded", String(!abierto));
-    menuLinks.classList.toggle("is-collapsed", abierto);
-});
+        /* ---------- Carrusel de artistas destacados ---------- */
         const spotlight = document.querySelector(".spotlight");
-        const slides = [...spotlight.querySelectorAll(".spotlight-slide")];
-        const counter = spotlight.querySelector(".spotlight-counter");
-        let activeSlide = 0;
 
-        spotlight.querySelectorAll(".spotlight-arrow").forEach((button) => {
-            button.addEventListener("click", () => {
-                slides[activeSlide].hidden = true;
-                activeSlide = (activeSlide + Number(button.dataset.direction) + slides.length) % slides.length;
-                slides[activeSlide].hidden = false;
-                slides[activeSlide].classList.remove("is-active");
-                void slides[activeSlide].offsetWidth;
-                slides[activeSlide].classList.add("is-active");
-                counter.textContent = `${String(activeSlide + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
+        if (spotlight) {
+            const slides = [...spotlight.querySelectorAll(".spotlight-slide")];
+            const counter = spotlight.querySelector(".spotlight-counter");
+            let activeSlide = 0;
+
+            spotlight.querySelectorAll(".spotlight-arrow").forEach((button) => {
+                button.addEventListener("click", () => {
+                    slides[activeSlide].hidden = true;
+                    activeSlide = (activeSlide + Number(button.dataset.direction) + slides.length) % slides.length;
+                    slides[activeSlide].hidden = false;
+                    slides[activeSlide].classList.remove("is-active");
+                    void slides[activeSlide].offsetWidth; // reinicia la animación
+                    slides[activeSlide].classList.add("is-active");
+                    counter.textContent = `${String(activeSlide + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
+                });
             });
-        });
-
+        }
     </script>
 
 </body>
 </html>
-
