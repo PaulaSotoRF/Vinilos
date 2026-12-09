@@ -17,8 +17,14 @@
 
     <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+ <!-- Texto en movimiento -->
+<div class="marquee">
+    <div class="marquee-content">
+        <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
+        <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
+    </div>
+</div>
 
     <!-- Menú lateral -->
 
@@ -46,6 +52,28 @@
         </nav>
     </aside>
 
+<!-- Menú lateral desplegable -->
+<aside class="menu">
+    <div class="menu-heading">
+        <h2><a href="#inicio">Vinyl<span>.</span></a></h2>
+
+
+        <button class="menu-toggle" type="button" aria-expanded="true" aria-controls="menu-links">
+            ☰ Secciones
+        </button>
+    </div>
+
+
+    <nav id="menu-links" class="menu-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#nosotros">Sobre nosotros</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#relevantes">Relevantes</a>
+        <a href="#historias">Historias</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</aside>
     <div class="page">
 
         <header>
@@ -360,22 +388,26 @@
                         </p>
                     </div>
 
-                   <div class="historia-video">
-    <h3>Descubre su música</h3>
+                   <div class="bm-player">
 
-    <div class="video-container">
-        <iframe
-            src="./brunomars.mp4"
-            title="Vídeo musical de Bruno Mars"
-            loading="lazy"
-            allowfullscreen>
-        </iframe>
-    </div>
+   <div style="display:flex; gap:10px; width:100%; align-items:flex-start;">
 
     <img
-        src="img/bruno-mars.gif"
-        alt="GIF animado de Bruno Mars"
-        class="bruno-gif">
+        src="./img/bruno-mars.gif"
+        alt="Bruno Mars GIF"
+        style="width:50%; border-radius:15px; display:block;"
+    />
+
+    <video
+        id="bmVideo"
+        src="./bruno-mars.mp4"
+        controls
+        loop
+        playsinline
+        preload="auto"
+        style="width:50%; border-radius:15px; display:block;"
+    ></video>
+
 </div>
 
                         <a
@@ -485,6 +517,44 @@
     </div>
 
     <script>
+const bmGif = document.getElementById("bmGif");
+const bmVideo = document.getElementById("bmVideo");
+const bmBtn = document.getElementById("bmBtn");
+
+bmBtn.addEventListener("click", async () => {
+
+    if (bmVideo.paused) {
+        bmGif.style.display = "none";
+        bmVideo.style.display = "block";
+
+        bmVideo.muted = false;
+        bmVideo.defaultMuted = false;
+        bmVideo.volume = 1;
+
+
+        try {
+            await bmVideo.play();
+            bmBtn.textContent = "⏸ Pausar a Bruno Mars";
+        } catch (error) {
+            console.error("Error:", error);
+            bmBtn.textContent = "No se pudo reproducir";
+        }
+
+    } else {
+        bmVideo.pause();
+        bmBtn.textContent = "▶ Escuchar a Bruno Mars";
+    }
+});
+
+
+        const menuToggle = document.querySelector(".menu-toggle");
+const menuLinks = document.querySelector(".menu-links");
+
+menuToggle.addEventListener("click", () => {
+    const abierto = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!abierto));
+    menuLinks.classList.toggle("is-collapsed", abierto);
+});
         const spotlight = document.querySelector(".spotlight");
         const slides = [...spotlight.querySelectorAll(".spotlight-slide")];
         const counter = spotlight.querySelector(".spotlight-counter");
@@ -501,6 +571,24 @@
                 counter.textContent = `${String(activeSlide + 1).padStart(2, "0")} / ${String(slides.length).padStart(2, "0")}`;
             });
         });
+
     </script>
+
+        
+
+    <!-- Funcionamiento del menú lateral -->
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const menuNav = document.getElementById("menuNav");
+
+        menuToggle.addEventListener("click", function () {
+            menuNav.classList.toggle("active");
+
+            const abierto = menuNav.classList.contains("active");
+            menuToggle.setAttribute("aria-expanded", abierto);
+        });
+    </script>
+
 </body>
 </html>
+
