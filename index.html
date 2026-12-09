@@ -21,10 +21,21 @@
 <body>
 
     <!-- Menú lateral -->
-    <aside class="menu">
-        <h2 style="color: rgb(214, 166, 79);">Vinyl<span>.</span></h2>
 
-        <nav>
+    <aside class="menu">
+        <div class="menu-heading">
+            <h2 style="color: rgb(214, 166, 79);">Vinyl<span>.</span></h2>
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-expanded="true"
+                aria-controls="menu-links">
+                ☰ Secciones
+            </button>
+        </div>
+
+        <nav id="menu-links" class="menu-links">
             <a href="#inicio">Inicio</a>
             <a href="#oferta">Oferta</a>
             <a href="#nosotros">Sobre nosotros</a>
