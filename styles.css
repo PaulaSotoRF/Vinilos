@@ -1905,13 +1905,13 @@ footer {
     text-decoration: none;
 }
 
-.menu-toggle {
+.menu .menu-heading .menu-toggle {
     align-self: flex-start;
     padding: 10px 14px;
-    border: 1px solid rgba(214, 166, 79, .5);
+    border: 1px solid rgb(214, 166, 79);
     border-radius: 4px;
-    color: rgb(214, 166, 79);
-    background: transparent;
+    color: #111;
+    background: rgb(214, 166, 79);
     font-family: inherit;
     font-size: 12px;
     letter-spacing: 1px;
@@ -1919,8 +1919,9 @@ footer {
     cursor: pointer;
 }
 
-.menu-toggle:hover {
-    background: rgb(214, 166, 79);
+.menu .menu-heading .menu-toggle:hover {
+    background: rgb(239, 190, 100);
+    border-color: rgb(239, 190, 100);
     color: #111;
 }
 
