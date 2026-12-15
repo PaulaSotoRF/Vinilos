@@ -1867,7 +1867,7 @@ footer {
 .marquee-content {
     display: flex;
     width: max-content;
-    animation: marquee-scroll 20s linear infinite;
+    animation: marquee-scroll 25s linear infinite;
 }
 
 .marquee-group {
