@@ -1867,17 +1867,26 @@ footer {
 .marquee-content {
     display: flex;
     width: max-content;
-    animation: marquee-scroll 25s linear infinite;
+    animation: marquee-scroll 20s linear infinite;
 }
 
-.marquee-content span {
+.marquee-group {
     flex-shrink: 0;
-    padding-right: 1rem;
+    width: max-content;
+}
+
+.marquee-group span {
+    display: block;
+    white-space: nowrap;
 }
 
 @keyframes marquee-scroll {
-    from { transform: translateX(0); }
-    to   { transform: translateX(-50%); }
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
 }
 
 @media (max-width: 1100px) {
