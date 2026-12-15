@@ -394,38 +394,38 @@
                         </p>
                     </div>
 
-                    <div class="bm-player">
-                        <!-- Contenedor con position: relative para servir de referencia -->
-                        <div style="position: relative; width: 100%; display: inline-block;">
-                    
-                            <!-- Vídeo de fondo -->
-                            <video
-                                id="bmVideo"
-                                src="https://www.youtube.com/watch?v=cBuqy7pvQjc&list=RDcBuqy7pvQjc&start_radio=1&pp=ygUYYnJ1bm8gbWFycyBzaW4gY29weXJpZ2h0oAcB0gcJCeAIAYcqIYzv"
-                                controls
-                                loop
-                                playsinline
-                                preload="metadata"
-                                style="width: 100%; border-radius: 15px; display: block;"
-                            ></video>
-                    
-                            <!-- GIF superpuesto encima -->
-                            <img
-                                src="./img/bruno-mars.gif"
-                                alt="Bruno Mars GIF"
-                                style="
-                                    position: absolute;
-                                    top: 15px;
-                                    left: 15px;
-                                    width: 25%;
-                                    border-radius: 15px;
-                                    z-index: 10;
-                                    pointer-events: none;
-                                "
-                            />
-                    
-                        </div>
+                   
+                <div class="bm-player">
+                    <div style="position: relative; width: 100%;">
+                
+                        <!-- Vídeo de YouTube -->
+                        <iframe
+                            src="https://www.youtube-nocookie.com/embed/cBuqy7pvQjc?loop=1&playlist=cBuqy7pvQjc"
+                            title="YouTube video player"
+                            style="width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 15px;"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                
+                        <!-- GIF superpuesto -->
+                        <img
+                            src="./img/bruno-mars.gif"
+                            alt="Bruno Mars GIF"
+                            style="
+                                position: absolute;
+                                top: 15px;
+                                left: 15px;
+                                width: 25%;
+                                border-radius: 15px;
+                                z-index: 10;
+                                pointer-events: none;
+                            "
+                        />
+                
                     </div>
+                </div>
+
 
                         <a
                             class="catalog-link"
