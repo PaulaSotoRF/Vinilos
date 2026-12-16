@@ -39,7 +39,7 @@
         </div>
     </div>
 </div>
-    
+
     <!-- Menú lateral desplegable (único) -->
     <aside class="menu">
         <div class="menu-heading">
@@ -166,7 +166,7 @@
                     categorías. Desde los más clásicos a los más actuales. Tus vinilos, en un solo lugar.
                 </p>
 
-                <!-- Acordeón de texto (movido aquí, con id propio) -->
+                <!-- Acordeón de texto -->
                 <div class="menu-acordeon" id="nosotros-acordeon">
                     <h3>Sobre Vinyl Records</h3>
                     <p>Descubre nuestra colección de discos de vinilo.</p>
@@ -205,7 +205,7 @@
                             Guitarras, directos y clásicos que nunca pasan de moda.
                         </p>
                         <span class="cantidad">120 discos</span>
-                        <button data-genre="Rock">Ver discos</button>
+                        <button class="btn-ver" data-genre="Rock">Ver discos</button>
                     </article>
 
                     <article class="genero-card">
@@ -217,7 +217,7 @@
                             Improvisación y sonido cálido, ideal para una tarde tranquila.
                         </p>
                         <span class="cantidad">85 discos</span>
-                        <button data-genre="Jazz">Ver discos</button>
+                        <button class="btn-ver" data-genre="Jazz">Ver discos</button>
                     </article>
 
                     <article class="genero-card">
@@ -229,7 +229,7 @@
                             Voces y guitarras acústicas con historias cercanas.
                         </p>
                         <span class="cantidad">60 discos</span>
-                        <button data-genre="Folk">Ver discos</button>
+                        <button class="btn-ver" data-genre="Folk">Ver discos</button>
                     </article>
 
                     <article class="genero-card">
@@ -241,7 +241,7 @@
                             Ritmo, emoción y grandes voces de todas las épocas.
                         </p>
                         <span class="cantidad">70 discos</span>
-                        <button data-genre="Soul">Ver discos</button>
+                        <button class="btn-ver" data-genre="Soul">Ver discos</button>
                     </article>
 
                     <article class="genero-card">
@@ -253,7 +253,7 @@
                             Sintetizadores y ritmos para bailar o concentrarte.
                         </p>
                         <span class="cantidad">95 discos</span>
-                        <button data-genre="Electronica">Ver discos</button>
+                        <button class="btn-ver" data-genre="Electrónica">Ver discos</button>
                     </article>
 
                     <article class="genero-card">
@@ -265,7 +265,7 @@
                             Orquestas y solistas grabados para escuchar sin prisa.
                         </p>
                         <span class="cantidad">50 discos</span>
-                        <button data-genre="Clasico">Ver discos</button>
+                        <button class="btn-ver" data-genre="Clásica">Ver discos</button>
                     </article>
 
                 </div>
@@ -288,7 +288,7 @@
                                 <span class="badge">Rock alternativo</span>
                                 <h3>The Neighbourhood</h3>
                                 <p>Banda estadounidense de rock alternativo conocida por su sonido atmosférico, guitarras envolventes y estética en blanco y negro.</p>
-                                <button class="discography-button" data-artist="The Neighbourhood">Ver discografía</button>                            
+                                <button class="discography-button" data-artist="The Neighbourhood">Ver discografía</button>
                             </div>
                         </article>
 
@@ -300,7 +300,7 @@
                                 <span class="badge">R&amp;B · Pop</span>
                                 <h3>The Weeknd</h3>
                                 <p>Artista canadiense que combina R&amp;B, pop y sonidos electrónicos, con una identidad visual y musical inconfundible.</p>
-                                <button class="discography-button" data-artist="The Weeknd">Ver discografía</button>                            
+                                <button class="discography-button" data-artist="The Weeknd">Ver discografía</button>
                             </div>
                         </article>
 
@@ -312,7 +312,8 @@
                                 <span class="badge">Hip-hop</span>
                                 <h3>Travis Scott</h3>
                                 <p>Rapero y productor estadounidense reconocido por sus paisajes sonoros expansivos y sus directos llenos de energía.</p>
-                                <button class="discography-button" data-artist="Travis Scott">Ver discografía</button>                            </div>
+                                <button class="discography-button" data-artist="Travis Scott">Ver discografía</button>
+                            </div>
                         </article>
 
                         <article class="spotlight-slide" hidden>
@@ -323,7 +324,8 @@
                                 <span class="badge">Pop alternativo</span>
                                 <h3>Chase Atlantic</h3>
                                 <p>Trío australiano que mezcla pop alternativo, R&amp;B y elementos de rock con un sonido oscuro y contemporáneo.</p>
-                                <button class="discography-button" data-artist="Chase Atlantic">Ver discografía</button>                            </div>
+                                <button class="discography-button" data-artist="Chase Atlantic">Ver discografía</button>
+                            </div>
                         </article>
                     </div>
 
@@ -392,48 +394,38 @@
                         </p>
                     </div>
 
-                   
-                <div class="bm-player">
-                    <div style="position: relative; width: 100%;">
-                
-                       
-                        <!-- Vídeo de YouTube -->
-                        <iframe
-                            src="https://www.youtube-nocookie.com/embed/fXw0jcYbqdo?loop=1&playlist=fXw0jcYbqdo"
-                            title="YouTube video player"
-                            style="width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 15px;"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            referrerpolicy="strict-origin-when-cross-origin"
-                            allowfullscreen>
-                        </iframe>
+                    <!-- Vídeo a todo el ancho de la tarjeta -->
+                    <div class="historia-video">
+                        <div class="historia-video-header">
+                            <span class="eyebrow">Escúchalo</span>
+                            <h3>Bruno Mars en vídeo</h3>
+                        </div>
 
-                
-                        <!-- GIF superpuesto -->
-                        <img
-                            src="./img/bruno-mars.gif"
-                            alt="Bruno Mars GIF"
-                            style="
-                                position: absolute;
-                                top: 15px;
-                                left: 15px;
-                                width: 25%;
-                                border-radius: 15px;
-                                z-index: 10;
-                                pointer-events: none;
-                            "
-                        />
-                
-                    </div>
-                </div>
+                        <div class="video-container">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/fXw0jcYbqdo?loop=1&playlist=fXw0jcYbqdo"
+                                title="Vídeo de Bruno Mars en YouTube"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                            </iframe>
 
+                            <img
+                                src="./img/bruno-mars.gif"
+                                alt="Bruno Mars GIF"
+                                style="position: absolute; top: 15px; left: 15px; width: 25%; border-radius: 15px; z-index: 10; pointer-events: none;">
+                        </div>
+
+                        <p class="video-caption">
+                            Una de las canciones del álbum que puedes encontrar en formato vinilo.
+                        </p>
 
                         <a
-                            class="catalog-link"
+                            class="historia-youtube"
                             href="https://www.youtube.com/watch?v=fXw0jcYbqdo&list=RDfXw0jcYbqdo&start_radio=1"
                             target="_blank"
-                            rel="noopener noreferrer"
-                            style="color: rgb(214, 166, 79); background-color: #fff;">
-                            Ver vídeo en YouTube
+                            rel="noopener noreferrer">
+                            Ver vídeo en YouTube <span aria-hidden="true">↗</span>
                         </a>
                     </div>
 
@@ -529,12 +521,26 @@
             </div>
         </footer>
 
-        <footer>
+        <footer class="legal-footer">
             <span>Patrocinado por Prime Systems</span>
             <span>Colaboración con SoundWave</span>
             <span>© 2026 Vinyl. Todos los derechos reservados.</span>
         </footer>
 
+    </div><!-- /.page -->
+
+    <!-- Ventana emergente de discos y discografías (antes del script) -->
+    <div class="vinyl-modal" id="vinylModal" aria-hidden="true">
+        <div class="vinyl-modal-content">
+            <button class="modal-close" id="modalClose"
+                    aria-label="Cerrar">&times;</button>
+
+            <span class="eyebrow">VINYL RECORDS · CATÁLOGO</span>
+            <h2 id="modalTitle">Nuestros discos</h2>
+            <p id="modalDescription"></p>
+
+            <div class="vinyl-list" id="vinylList"></div>
+        </div>
     </div>
 
     <script>
@@ -560,8 +566,13 @@
                 abierto ? cerrarMenu() : abrirMenu();
             });
 
+            // Escape cierra el menú solo si el modal no está abierto
             document.addEventListener("keydown", (e) => {
-                if (e.key === "Escape") cerrarMenu();
+                const modalAbierto = document
+                    .getElementById("vinylModal")
+                    .classList.contains("active");
+
+                if (e.key === "Escape" && !modalAbierto) cerrarMenu();
             });
         }
 
@@ -586,165 +597,149 @@
             });
         }
 
-        
-const vinylData = {
-    Rock: [
-        "The Dark Side of the Moon - Pink Floyd",
-        "Abbey Road - The Beatles",
-        "Nevermind - Nirvana",
-        "AM - Arctic Monkeys"
-    ],
-    Jazz: [
-        "Kind of Blue - Miles Davis",
-        "Blue Train - John Coltrane",
-        "Time Out - Dave Brubeck"
-    ],
-    Folk: [
-        "Harvest - Neil Young",
-        "Blue - Joni Mitchell",
-        "Pink Moon - Nick Drake"
-    ],
-    Soul: [
-        "What's Going On - Marvin Gaye",
-        "Songs in the Key of Life - Stevie Wonder",
-        "I Never Loved a Man - Aretha Franklin"
-    ],
-    Electrónica: [
-        "Discovery - Daft Punk",
-        "Random Access Memories - Daft Punk",
-        "Selected Ambient Works - Aphex Twin"
-    ],
-    Clásica: [
-        "Las cuatro estaciones - Vivaldi",
-        "Claro de luna - Beethoven",
-        "Réquiem - Mozart"
-    ]
-};
+        /* ---------- Datos de catálogo y discografías ---------- */
+        const vinylData = {
+            Rock: [
+                "The Dark Side of the Moon - Pink Floyd",
+                "Abbey Road - The Beatles",
+                "Nevermind - Nirvana",
+                "AM - Arctic Monkeys"
+            ],
+            Jazz: [
+                "Kind of Blue - Miles Davis",
+                "Blue Train - John Coltrane",
+                "Time Out - Dave Brubeck"
+            ],
+            Folk: [
+                "Harvest - Neil Young",
+                "Blue - Joni Mitchell",
+                "Pink Moon - Nick Drake"
+            ],
+            Soul: [
+                "What's Going On - Marvin Gaye",
+                "Songs in the Key of Life - Stevie Wonder",
+                "I Never Loved a Man - Aretha Franklin"
+            ],
+            Electrónica: [
+                "Discovery - Daft Punk",
+                "Random Access Memories - Daft Punk",
+                "Selected Ambient Works - Aphex Twin"
+            ],
+            Clásica: [
+                "Las cuatro estaciones - Vivaldi",
+                "Claro de luna - Beethoven",
+                "Réquiem - Mozart"
+            ]
+        };
 
-const artistData = {
-    "The Neighbourhood": [
-        "I Love You. (2013)",
-        "Wiped Out! (2015)",
-        "The Neighbourhood (2018)",
-        "Chip Chrome & The Mono-Tones (2020)"
-    ],
-    "The Weeknd": [
-        "Kiss Land (2013)",
-        "Beauty Behind the Madness (2015)",
-        "Starboy (2016)",
-        "After Hours (2020)",
-        "Dawn FM (2022)",
-        "Hurry Up Tomorrow (2025)"
-    ],
-    "Travis Scott": [
-        "Rodeo (2015)",
-        "Birds in the Trap Sing McKnight (2016)",
-        "Astroworld (2018)",
-        "Utopia (2023)"
-    ],
-    "Chase Atlantic": [
-        "Chase Atlantic (2017)",
-        "Phases (2019)",
-        "Beauty in Death (2021)",
-        "Lost in Heaven (2024)"
-    ]
-};
+        const artistData = {
+            "The Neighbourhood": [
+                "I Love You. (2013)",
+                "Wiped Out! (2015)",
+                "The Neighbourhood (2018)",
+                "Chip Chrome & The Mono-Tones (2020)"
+            ],
+            "The Weeknd": [
+                "Kiss Land (2013)",
+                "Beauty Behind the Madness (2015)",
+                "Starboy (2016)",
+                "After Hours (2020)",
+                "Dawn FM (2022)",
+                "Hurry Up Tomorrow (2025)"
+            ],
+            "Travis Scott": [
+                "Rodeo (2015)",
+                "Birds in the Trap Sing McKnight (2016)",
+                "Astroworld (2018)",
+                "Utopia (2023)"
+            ],
+            "Chase Atlantic": [
+                "Chase Atlantic (2017)",
+                "Phases (2019)",
+                "Beauty in Death (2021)",
+                "Lost in Heaven (2024)"
+            ]
+        };
 
-const modal = document.getElementById("vinylModal");
-const modalTitle = document.getElementById("modalTitle");
-const modalDescription = document.getElementById("modalDescription");
-const vinylList = document.getElementById("vinylList");
-const closeModal = document.getElementById("modalClose");
+        /* ---------- Ventana emergente ---------- */
+        const modal = document.getElementById("vinylModal");
+        const modalTitle = document.getElementById("modalTitle");
+        const modalDescription = document.getElementById("modalDescription");
+        const vinylList = document.getElementById("vinylList");
+        const closeModal = document.getElementById("modalClose");
 
-function showVinyl(title, description, albums) {
-    modalTitle.textContent = title;
-    modalDescription.textContent = description;
-    vinylList.replaceChildren();
+        function showVinyl(title, description, albums) {
+            modalTitle.textContent = title;
+            modalDescription.textContent = description;
+            vinylList.replaceChildren();
 
-    albums.forEach((album, index) => {
-        const card = document.createElement("article");
-        card.className = "vinyl-item";
+            albums.forEach((album, index) => {
+                const card = document.createElement("article");
+                card.className = "vinyl-item";
 
-        const number = document.createElement("span");
-        number.className = "vinyl-number";
-        number.textContent = String(index + 1).padStart(2, "0");
+                const number = document.createElement("span");
+                number.className = "vinyl-number";
+                number.textContent = String(index + 1).padStart(2, "0");
 
-        const name = document.createElement("h3");
-        name.textContent = album;
+                const name = document.createElement("h3");
+                name.textContent = album;
 
-        const label = document.createElement("p");
-        label.textContent = "Disponible para consultar";
+                const label = document.createElement("p");
+                label.textContent = "Disponible para consultar";
 
-        card.append(number, name, label);
-        vinylList.appendChild(card);
-    });
+                card.append(number, name, label);
+                vinylList.appendChild(card);
+            });
 
-    modal.classList.add("active");
-    modal.setAttribute("aria-hidden", "false");
-    closeModal.focus();
-}
+            modal.classList.add("active");
+            modal.setAttribute("aria-hidden", "false");
+            closeModal.focus();
+        }
 
-// Botones del catálogo
-document.querySelectorAll("[data-genre]").forEach(button => {
-    button.addEventListener("click", () => {
-        const genre = button.dataset.genre;
+        // Botones del catálogo
+        document.querySelectorAll("[data-genre]").forEach(button => {
+            button.addEventListener("click", () => {
+                const genre = button.dataset.genre;
 
-        showVinyl(
-            "Discos de " + genre,
-            "Descubre nuestra selección de vinilos de " + genre + ".",
-            vinylData[genre] || []
-        );
-    });
-});
+                showVinyl(
+                    "Discos de " + genre,
+                    "Descubre nuestra selección de vinilos de " + genre + ".",
+                    vinylData[genre] || []
+                );
+            });
+        });
 
-// Botones de discografía
-document.querySelectorAll("[data-artist]").forEach(button => {
-    button.addEventListener("click", () => {
-        const artist = button.dataset.artist;
+        // Botones de discografía
+        document.querySelectorAll("[data-artist]").forEach(button => {
+            button.addEventListener("click", () => {
+                const artist = button.dataset.artist;
 
-        showVinyl(
-            "Discografía · " + artist,
-            "Álbumes destacados de " + artist + ".",
-            artistData[artist] || []
-        );
-    });
-});
+                showVinyl(
+                    "Discografía · " + artist,
+                    "Álbumes destacados de " + artist + ".",
+                    artistData[artist] || []
+                );
+            });
+        });
 
-// Cerrar ventana
-function hideVinyl() {
-    modal.classList.remove("active");
-    modal.setAttribute("aria-hidden", "true");
-}
+        // Cerrar ventana
+        function hideVinyl() {
+            modal.classList.remove("active");
+            modal.setAttribute("aria-hidden", "true");
+        }
 
-closeModal.addEventListener("click", hideVinyl);
+        closeModal.addEventListener("click", hideVinyl);
 
-modal.addEventListener("click", event => {
-    if (event.target === modal) hideVinyl();
-});
+        modal.addEventListener("click", event => {
+            if (event.target === modal) hideVinyl();
+        });
 
-document.addEventListener("keydown", event => {
-    if (event.key === "Escape" && modal.classList.contains("active")) {
-        hideVinyl();
-    }
-});
-
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape" && modal.classList.contains("active")) {
+                hideVinyl();
+            }
+        });
     </script>
-
-    
-<!-- Ventana emergente de discos y discografías -->
-<div class="vinyl-modal" id="vinylModal" aria-hidden="true">
-    <div class="vinyl-modal-content">
-        <button class="modal-close" id="modalClose"
-                aria-label="Cerrar">&times;</button>
-
-        <span class="eyebrow">VINYL RECORDS · CATÁLOGO</span>
-        <h2 id="modalTitle">Nuestros discos</h2>
-        <p id="modalDescription"></p>
-
-        <div class="vinyl-list" id="vinylList"></div>
-    </div>
-</div>
-
 
 </body>
 </html>
